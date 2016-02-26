@@ -1,3 +1,10 @@
+## 2.2 (2016022600)
+* Fix Download issue
+* Fix local storage issue on iPad(iOS 8 or newer version)
+* Fix 'read only mode' issue on iPad(iOS 8 or newer version)
+* Fix audio problem partially(still some time audio is coming with nosily in iOS 8 or newer version)
+* Display relative messages in below iOS 8 versions.
+
 ## 2.1(2016021500)
 * Update deprecated function `MediaStream.stop()` of chrome for screen share, [For more info.](https://developers.google.com/web/updates/2015/07/mediastream-deprecations?hl=en)
 
