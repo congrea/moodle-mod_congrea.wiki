@@ -1,5 +1,5 @@
 ## 2.3 (2016031000)
-* Now able to record the session on local moodle when selected 'online server' as well.
+* Now able to record the session on local moodle even when selected 'online server'.
 * Synchronize play/pause youtube video.
 
 ## 2.2 (2016022600)
