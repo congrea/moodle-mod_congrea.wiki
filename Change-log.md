@@ -1,3 +1,7 @@
+## 2.3 (2016031000)
+* Now able to record the session on local moodle when selected 'online server' as well.
+* Synchronize play/pause youtube video.
+
 ## 2.2 (2016022600)
 * Fix Download issue
 * Fix local storage issue on iPad(iOS 8 or newer version)
