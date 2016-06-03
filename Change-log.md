@@ -1,3 +1,5 @@
+## 2.4 (2016060300)
+* Now HTML5 presentations can be shared in real time
 ## 2.3 (2016031000)
 * Now able to record the session on local moodle even when selected 'online server'.
 * Synchronize play/pause youtube video.
