@@ -1,3 +1,6 @@
+## 2.5 (2016070400)
+* Created own web service by which recording file would travel directly into user's moodle for saving, which means the cross origin problem is solved.
+
 ## 2.4 (2016060300)
 * Now HTML5 presentations can be shared in real time
 
