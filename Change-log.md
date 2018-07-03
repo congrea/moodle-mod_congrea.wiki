@@ -31,3 +31,8 @@
 * Code editor
 * Audio sharing
 * Recording & Playback
+
+## 2.8 (2018070200)
+* Restructure congrea poll table.
+* Delete congrea_poll_question table.
+* Fix hidden quiz not displayed in congrea
