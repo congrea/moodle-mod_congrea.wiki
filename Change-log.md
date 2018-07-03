@@ -1,3 +1,13 @@
+## 2.7 (2018060200)
+* Add poll features.
+* Add quiz features.
+* Add document share features.
+
+## 2.8 (2018070200)
+* Restructure congrea poll table.
+* Delete congrea_poll_question table.
+* Fix hidden quiz not displayed in congrea.
+
 ## 2.5 (2016070400)
 * Created own web service by which recording file would travel directly into user's moodle for saving, which means the cross origin problem is solved.
 
@@ -32,12 +42,3 @@
 * Audio sharing
 * Recording & Playback
 
-## 2.7 (2018060200)
-* Add poll features.
-* Add quiz features.
-* Add document share features.
-
-## 2.8 (2018070200)
-* Restructure congrea poll table.
-* Delete congrea_poll_question table.
-* Fix hidden quiz not displayed in congrea.
