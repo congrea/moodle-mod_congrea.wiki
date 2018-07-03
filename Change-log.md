@@ -32,6 +32,11 @@
 * Audio sharing
 * Recording & Playback
 
+## 2.7 (2018060200)
+* Add poll features.
+* Add quiz features.
+* Add document share features.
+
 ## 2.8 (2018070200)
 * Restructure congrea poll table.
 * Delete congrea_poll_question table.
