@@ -1,5 +1,8 @@
+## 2.9 (2018081100)
+* Provide congrea support from moodle 3.0 
 ## 2.8.1 (2018072800)
 * Handle cancel button of upload form.
+* Add validation on upload session file.
 ## 2.8 (2018070200)
 * Restructure congrea poll table.
 * Delete congrea_poll_question table.
