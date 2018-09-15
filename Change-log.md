@@ -1,5 +1,6 @@
 ## 2.9 (2018081100)
-* Provide congrea support from moodle 3.0 
+* Provide congrea support from moodle 3.0
+* Provide congrea support from totara 
 ## 2.8.1 (2018072800)
 * Handle cancel button of upload form.
 * Add validation on upload session file.
