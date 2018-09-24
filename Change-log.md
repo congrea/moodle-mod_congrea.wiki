@@ -1,5 +1,6 @@
 ## 3.0 (2018092200)
 * Fix Backup and restore from moodle lower version to higher version.
+* congrea session files is save in moodle file api. 
 ## 2.9 (2018081100)
 * Provide congrea support from moodle 3.0
 * Provide congrea support from totara 
